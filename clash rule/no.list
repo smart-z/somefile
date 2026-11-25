@@ -70,3 +70,6 @@ DOMAIN-SUFFIX,toolbox.parallels.com
 DOMAIN-SUFFIX,desktop.parallels.com
 DOMAIN-SUFFIX,update.parallels.com
 DOMAIN-SUFFIX,account.parallels.com
+
+
+DOMAIN-SUFFIX,ingest.t3.codes
