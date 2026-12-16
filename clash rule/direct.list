@@ -46,6 +46,6 @@ DOMAIN-SUFFIX,bitwarden.net
 DOMAIN,osxapps.itunes.apple.com
 DOMAIN,iosapps.itunes.apple.com
 DOMAIN,releases.diabrowser.com
-DOMAIN,www.amazon.co.jp
-DOMAIN,m.media-amazon.com
-DOMAIN,pkgs.tailscale.com
+# [2026-12-16 实测直连丢包/慢于代理，撤回保稳] DOMAIN,www.amazon.co.jp
+# [2026-12-16 实测直连丢包/慢于代理，撤回保稳] DOMAIN,m.media-amazon.com
+# [2026-12-16 实测直连丢包/慢于代理，撤回保稳] DOMAIN,pkgs.tailscale.com
