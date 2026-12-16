@@ -41,3 +41,11 @@ DOMAIN-SUFFIX,time.android.com
 
 DOMAIN-SUFFIX,bitwarden.com
 DOMAIN-SUFFIX,bitwarden.net
+
+## 2026-12-16 代理流量台账优化（Apple下载 / 更新 / 日亚直连）
+DOMAIN,osxapps.itunes.apple.com
+DOMAIN,iosapps.itunes.apple.com
+DOMAIN,releases.diabrowser.com
+DOMAIN,www.amazon.co.jp
+DOMAIN,m.media-amazon.com
+DOMAIN,pkgs.tailscale.com
