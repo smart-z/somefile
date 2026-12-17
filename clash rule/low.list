@@ -28,9 +28,3 @@ DOMAIN-SUFFIX,userapi.com
 DOMAIN-SUFFIX,akirabox.com
 DOMAIN-SUFFIX,userstorage.mega.co.nz
 DOMAIN-SUFFIX,mediafire.com
-
-## Hugging Face 模型大文件下载（走 0.1 倍率）
-DOMAIN-SUFFIX,huggingface.co
-DOMAIN-SUFFIX,hf.co
-DOMAIN-SUFFIX,xethub.hf.co
-DOMAIN-SUFFIX,hf-mirror.com
