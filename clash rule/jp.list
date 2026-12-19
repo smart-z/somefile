@@ -14,7 +14,7 @@ DOMAIN-SUFFIX,sehuatang.net
 DOMAIN-SUFFIX,91acg.xyz
 
 DOMAIN-SUFFIX,recaptcha.net
-DOMAIN-KEYWORD,cloudflare
+## [2026-12-20 注释保留: 避免 Cloudflare 门禁跨区/拆IP] DOMAIN-KEYWORD,cloudflare
 
 DOMAIN-SUFFIX,designer.microsoft.com
 
