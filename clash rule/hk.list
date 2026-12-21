@@ -1,5 +1,5 @@
 DOMAIN-SUFFIX,inoreader.com
-DOMAIN-SUFFIX,m-team.cc
+# [2026-12-21 1IK香港IEPL段被M-Team源站403拉黑，已迁移至 jp.list] DOMAIN-SUFFIX,m-team.cc
 
 DOMAIN-SUFFIX,playno1.com
 DOMAIN-SUFFIX,hanime1.me
